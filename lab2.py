@@ -8,3 +8,4 @@ print("Employee Name:", name)
 print("Daily Wage:", wage)
 print("Working Days:", days)
 print("Total Wages:", total)
+total = (wage * days) + 200
